@@ -1,0 +1,9 @@
+使用方式：複製下方訊息，貼進 ChatGPT、Claude、Grok 等能讀 GitHub 的 AI。
+
+請閱讀 https://github.com/chelseaweng/ssr-market-research ，依照裡面的 SKILL.md 幫我做 SSR 市場研究。
+
+我的店家／品牌網址：
+我想比較的方案或問題：
+請先測 40–100 位虛擬顧客，用自然語言回答意願及原因，再實際做語意向量評分。輸出表格與改善建議。若工具不足，清楚說明，不要編造分數；不可把模擬結果當真人購買率，也不要使用付費 API 或公開發布。
+
+如果 AI 無法開啟網址，下載完整 Prompt（PROMPT.zh-TW.md）並貼入對話，或下載 Skill ZIP 後附加給 AI。這不會自動永久安裝。
